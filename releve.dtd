@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT releve (dateReleve, solde, operations+) >
+<!ELEMENT operations (operation+) >
+<!ELEMENT operation EMPTY >
+
+<!ATTLIST releve 
+          rib CDATA #REQUIRED
+        >
+<!ATTLIST operations
+            dateDebut CDATA #REQUIRED
+            dateFin CDATA #REQUIRED
+            >
+<!ATTLIST operation 
+           type (DEBIT|CREDIT) 'DEBIT'
+           date CDATA #REQUIRED
+           montant CDATA #REQUIRED
+           description CDATA #REQUIRED
+           >
